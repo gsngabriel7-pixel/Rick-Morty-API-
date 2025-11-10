@@ -1,0 +1,61 @@
+/* Definições globais */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0; /* Cor de fundo leve */
+}
+
+header {
+    background-color: #4CAF50; /* Verde Rick and Morty */
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Estilo para o container de cards (Grid para responsividade) */
+.character-cards-container {
+    display: grid;
+    /* Define o layout de colunas para ser responsivo */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+    gap: 20px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Estilo para cada Card de Personagem */
+.character-card {
+    background-color: white;
+    border: 2px solid #333;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.character-card:hover {
+    transform: translateY(-5px); /* Efeito de elevação ao passar o mouse */
+}
+
+.character-image {
+    width: 100%;
+    max-width: 200px;
+    height: auto;
+    border-radius: 50%; /* Imagem redonda para Rick and Morty */
+    border: 3px solid #66bb6a;
+}
+
+/* Estilo para o Status (para diferenciar Morto/Vivo/Desconhecido) */
+.character-card strong {
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #333;
+    color: white;
+    margin-top: 20px;
+}
